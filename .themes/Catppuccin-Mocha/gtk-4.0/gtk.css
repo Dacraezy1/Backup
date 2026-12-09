@@ -1,0 +1,275 @@
+/* ══════════════════════════════════════════════════════════════
+ *  Catppuccin Mocha GTK 3 / 4 Stylesheet
+ *  Full Caret, Selection, and Catppuccin Styling
+ * ══════════════════════════════════════════════════════════════ */
+
+/* Catppuccin Mocha Palette */
+@define-color base      #1e1e2e;
+@define-color mantle    #181825;
+@define-color crust     #11111b;
+
+@define-color text      #cdd6f4;
+@define-color subtext0  #a6adc8;
+@define-color subtext1  #bac2de;
+
+@define-color surface0  #313244;
+@define-color surface1  #45475a;
+@define-color surface2  #585b70;
+
+@define-color overlay0  #6c7086;
+@define-color overlay1  #7f849c;
+@define-color overlay2  #9399b2;
+
+@define-color blue      #89b4fa;
+@define-color lavender  #b4befe;
+@define-color sapphire  #74c7ec;
+@define-color sky       #89dceb;
+@define-color teal      #94e2d5;
+@define-color green     #a6e3a1;
+@define-color yellow    #f9e2af;
+@define-color peach     #fab387;
+@define-color maroon    #eba0ac;
+@define-color red       #f38ba8;
+@define-color mauve     #cba6f7;
+@define-color pink      #f5c2e7;
+@define-color flamingo  #f2cdcd;
+@define-color rosewater #f5e0dc;
+
+/* Global Selection & Caret Definition */
+@define-color theme_selected_bg_color #89b4fa;
+@define-color theme_selected_fg_color #11111b;
+@define-color accent_color @blue;
+@define-color accent_bg_color @blue;
+@define-color accent_fg_color @crust;
+
+@define-color theme_bg_color @base;
+@define-color theme_fg_color @text;
+@define-color theme_base_color @base;
+@define-color theme_text_color @text;
+@define-color placeholder_text_color @overlay0;
+
+@define-color window_bg_color @base;
+@define-color window_fg_color @text;
+@define-color view_bg_color @base;
+@define-color view_fg_color @text;
+
+@define-color headerbar_bg_color @mantle;
+@define-color headerbar_fg_color @text;
+@define-color headerbar_border_color @surface0;
+@define-color headerbar_backdrop_color @mantle;
+
+@define-color card_bg_color @surface0;
+@define-color card_fg_color @text;
+@define-color dialog_bg_color @base;
+@define-color dialog_fg_color @text;
+@define-color popover_bg_color @surface0;
+@define-color popover_fg_color @text;
+
+/* ── 1. Text Insertion Caret / Blinking Cursor (|) ───────────── */
+* {
+    caret-color: #cdd6f4;
+    -GtkWidget-cursor-color: #cdd6f4;
+    -GtkWidget-secondary-cursor-color: #89b4fa;
+}
+
+entry, entry text, textview, textview text {
+    caret-color: #cdd6f4;
+    -GtkWidget-cursor-color: #cdd6f4;
+}
+
+/* ── 2. Text Selection Highlight (Blue #89b4fa) ──────────────── */
+::selection {
+    background-color: #89b4fa;
+    color: #11111b;
+}
+
+*:selected, selection {
+    background-color: #89b4fa;
+    color: #11111b;
+}
+
+entry:selected, entry text:selected, entry selection, entry text selection {
+    background-color: #89b4fa;
+    color: #11111b;
+}
+
+textview:selected, textview text:selected, textview selection, textview text selection {
+    background-color: #89b4fa;
+    color: #11111b;
+}
+
+label:selected {
+    background-color: #89b4fa;
+    color: #11111b;
+}
+
+/* ── 3. Base Windows & Dialogs ───────────────────────────────── */
+window, dialog, .background {
+    background-color: @base;
+    color: @text;
+}
+
+headerbar {
+    background-color: @mantle;
+    color: @text;
+    border-bottom: 1px solid @surface0;
+    box-shadow: none;
+}
+
+headerbar button {
+    background-color: @surface0;
+    color: @text;
+    border-radius: 6px;
+    border: 1px solid @surface1;
+}
+
+headerbar button:hover {
+    background-color: @surface1;
+    color: @blue;
+}
+
+/* ── 4. Thunar & File Chooser Treeview & Views ───────────────── */
+treeview, .view, iconview {
+    background-color: @base;
+    color: @text;
+}
+
+treeview:selected, .view:selected, iconview:selected {
+    background-color: @blue;
+    color: @crust;
+}
+
+/* Places Sidebar */
+.sidebar, placessidebar, stacksidebar {
+    background-color: @mantle;
+    color: @text;
+    border-right: 1px solid @surface0;
+}
+
+placessidebar row {
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+
+placessidebar row:hover {
+    background-color: @surface0;
+    color: @blue;
+}
+
+placessidebar row:selected {
+    background-color: @blue;
+    color: @crust;
+    font-weight: bold;
+}
+
+/* ── 5. Input Entries ────────────────────────────────────────── */
+entry {
+    background-color: @surface0;
+    color: @text;
+    border: 1px solid @surface1;
+    border-radius: 6px;
+    padding: 6px 10px;
+}
+
+entry:focus {
+    border-color: @blue;
+    box-shadow: 0 0 0 1px @blue;
+}
+
+/* ── 6. Buttons ──────────────────────────────────────────────── */
+button {
+    background-color: @surface0;
+    color: @text;
+    border: 1px solid @surface1;
+    border-radius: 6px;
+    padding: 5px 12px;
+}
+
+button:hover {
+    background-color: @surface1;
+    border-color: @blue;
+    color: @blue;
+}
+
+button:active, button:checked {
+    background-color: @blue;
+    color: @crust;
+}
+
+button.suggested-action {
+    background-color: @blue;
+    color: @crust;
+    font-weight: bold;
+}
+
+button.destructive-action {
+    background-color: @red;
+    color: @crust;
+}
+
+/* ── 7. Menus & Popovers ─────────────────────────────────────── */
+menu, popover, popover.background {
+    background-color: @surface0;
+    color: @text;
+    border: 1px solid @surface1;
+    border-radius: 8px;
+    padding: 6px;
+}
+
+menu menuitem {
+    padding: 5px 8px;
+    border-radius: 4px;
+}
+
+menu menuitem:hover {
+    background-color: @blue;
+    color: @crust;
+}
+
+/* ── 8. Scrollbars ───────────────────────────────────────────── */
+scrollbar {
+    background-color: transparent;
+}
+
+scrollbar slider {
+    background-color: @surface1;
+    border-radius: 8px;
+    min-width: 6px;
+    min-height: 6px;
+}
+
+scrollbar slider:hover {
+    background-color: @blue;
+}
+
+/* ── 9. Notebook / Tabs ──────────────────────────────────────── */
+notebook > header {
+    background-color: @mantle;
+    border-bottom: 1px solid @surface0;
+}
+
+notebook > header tab {
+    padding: 6px 12px;
+    color: @subtext0;
+    background-color: @mantle;
+    border: none;
+}
+
+notebook > header tab:checked {
+    color: @blue;
+    background-color: @base;
+    border-bottom: 2px solid @blue;
+}
+
+/* Thunar Path Bar */
+thunar-path-bar button, .path-bar button {
+    background-color: @surface0;
+    color: @text;
+    border-radius: 4px;
+    margin: 2px;
+}
+
+thunar-path-bar button:hover, .path-bar button:hover {
+    background-color: @surface1;
+    color: @blue;
+}

@@ -1,0 +1,24 @@
+# Gruvbox Material Dark — GTK2
+gtk-color-scheme = "bg_color:#282828\nfg_color:#ddc7a1\nbase_color:#32302f\ntext_color:#ddc7a1\nselected_bg_color:#e78a4e\nselected_fg_color:#1b1b1b\ntooltip_bg_color:#32302f\ntooltip_fg_color:#ddc7a1"
+
+style "gruvbox-default" {
+  fg[NORMAL]        = "#ddc7a1"
+  fg[PRELIGHT]      = "#f2e5bc"
+  fg[ACTIVE]        = "#f2e5bc"
+  fg[SELECTED]      = "#1b1b1b"
+  fg[INSENSITIVE]   = "#928374"
+  bg[NORMAL]        = "#282828"
+  bg[PRELIGHT]      = "#3c3836"
+  bg[ACTIVE]        = "#504945"
+  bg[SELECTED]      = "#e78a4e"
+  bg[INSENSITIVE]   = "#32302f"
+  base[NORMAL]      = "#32302f"
+  base[PRELIGHT]    = "#3c3836"
+  base[SELECTED]    = "#e78a4e"
+  base[INSENSITIVE] = "#32302f"
+  text[NORMAL]      = "#ddc7a1"
+  text[PRELIGHT]    = "#f2e5bc"
+  text[SELECTED]    = "#1b1b1b"
+  text[INSENSITIVE] = "#928374"
+}
+class "*" style "gruvbox-default"

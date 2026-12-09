@@ -1,0 +1,62 @@
+# ══════════════════════════════════════════════════════════════
+#  Swaylock — Catppuccin Mocha  ·  Enhanced Lock Screen
+#  Elegant ring indicator with color-state feedback
+# ══════════════════════════════════════════════════════════════
+
+# ── Behavior ───────────────────────────────────────────────────
+ignore-empty-password
+show-failed-attempts
+daemonize
+
+# ── Typography ─────────────────────────────────────────────────
+font=JetBrainsMono Nerd Font
+font-size=22
+
+# ── Indicator ──────────────────────────────────────────────────
+indicator-radius=120
+indicator-thickness=12
+indicator-idle-visible
+
+# ── Background ─────────────────────────────────────────────────
+color=11111bff
+image=/home/younes/Pictures/Wallpapers/catppuccin-evening-sky.png
+scaling=fill
+
+# ── Lines & Separators ────────────────────────────────────────
+line-color=00000000
+separator-color=00000000
+line-uses-ring=false
+
+# ── Normal State (Idle / Typing) ──────────────────────────────
+inside-color=11111bcc
+ring-color=cba6f780
+key-hl-color=89b4fa
+bs-hl-color=f38ba8
+text-color=cdd6f4
+
+# ── Clear (Backspace All) ─────────────────────────────────────
+inside-clear-color=11111bcc
+ring-clear-color=f9e2af
+text-clear-color=f9e2af
+
+# ── Verifying ──────────────────────────────────────────────────
+inside-ver-color=11111bcc
+ring-ver-color=89dceb
+text-ver-color=89dceb
+
+# ── Wrong Password ────────────────────────────────────────────
+inside-wrong-color=11111bcc
+ring-wrong-color=f38ba8
+text-wrong-color=f38ba8
+
+# ── Caps Lock ──────────────────────────────────────────────────
+inside-caps-lock-color=11111bcc
+ring-caps-lock-color=fab387
+text-caps-lock-color=fab387
+caps-lock-key-hl-color=89b4fa
+caps-lock-bs-hl-color=f38ba8
+
+# ── Layout Text ────────────────────────────────────────────────
+layout-bg-color=11111b80
+layout-border-color=cba6f740
+layout-text-color=a6adc8

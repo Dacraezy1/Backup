@@ -1,0 +1,67 @@
+# ══════════════════════════════════════════════════════════════
+#  Swaylock — Gruvbox Material Dark
+#  warm ring · soft dark wallpaper · minimal
+# ══════════════════════════════════════════════════════════════
+
+# ── Behavior ───────────────────────────────────────────────────
+ignore-empty-password
+show-failed-attempts
+daemonize
+
+# ── Background ─────────────────────────────────────────────────
+image=/home/younes/Pictures/Wallpapers/gruvy-night.jpg
+scaling=fill
+color=1b1b1b
+
+# ── Typography ─────────────────────────────────────────────────
+font=JetBrainsMono Nerd Font
+font-size=22
+
+# ── Indicator Geometry ─────────────────────────────────────────
+indicator-radius=130
+indicator-thickness=8
+indicator-idle-visible
+indicator-caps-lock
+
+# ── Lines & Separators ─────────────────────────────────────────
+line-uses-inside
+separator-color=282828
+line-color=282828
+line-clear-color=282828
+line-caps-lock-color=282828
+line-ver-color=282828
+line-wrong-color=282828
+
+# ── Normal State (Idle / Typing) ──────────────────────────────
+inside-color=282828c0
+inside-caps-lock-color=282828c0
+ring-color=e78a4e
+ring-caps-lock-color=d3869b
+key-hl-color=d8a657
+bs-hl-color=ea6962
+text-color=ddc7a1
+text-caps-lock-color=d3869b
+
+# ── Clear (Backspace All) ─────────────────────────────────────
+inside-clear-color=282828c0
+ring-clear-color=d8a657
+text-clear-color=d8a657
+
+# ── Verifying State ───────────────────────────────────────────
+inside-ver-color=282828c0
+ring-ver-color=a9b665
+text-ver-color=a9b665
+
+# ── Wrong Password State ──────────────────────────────────────
+inside-wrong-color=282828c0
+ring-wrong-color=ea6962
+text-wrong-color=ea6962
+
+# ── Caps Lock State ───────────────────────────────────────────
+caps-lock-key-hl-color=d8a657
+caps-lock-bs-hl-color=ea6962
+
+# ── Layout Text Box ───────────────────────────────────────────
+layout-bg-color=282828c0
+layout-border-color=e78a4e
+layout-text-color=ddc7a1
